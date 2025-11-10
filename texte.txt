@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semisoroff Joaillerie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Semisoroff Joaillerie</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>L’art du bijou raffiné</h2>
+        <p>Des créations uniques, alliant élégance, savoir-faire et émotion.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Semisoroff Joaillerie — Tous droits réservés</p>
+</footer>
+</body>
+</html>
